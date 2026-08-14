@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: normal;
+  src: url(http://localhost:9000/tibly-media/sites/b1cccc8a-8fed-405e-bef2-c0de3ae5b66c/5248f4db443f2898fa2bf43e4a6d9331.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(http://localhost:9000/tibly-media/sites/b1cccc8a-8fed-405e-bef2-c0de3ae5b66c/bd09e37365ec1cbc58b44f8bfbf8f131.ttf) format('truetype');
+}
